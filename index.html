@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio IA - Franco</title>
+  <link rel="stylesheet" href="src/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="banner-overlay">
+      <h1>Franco Ludvig — AI Artist / Prompt Engineer</h1>
+      <div class="descricao">
+        <p>No campo da IA, tenho experiência prática em Engenharia de Prompts para criação de conteúdo multimídia consistente (imagens, vídeos e personagens).</p>
+        <p>Dedico-me à criação de Agentes de IA customizados (Gems do Google Gemini) para automatizar tarefas específicas.</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#galeria-fotos">Galeria de Fotos</a></li>
+          <li><a href="#galeria-videos">Galeria de Vídeos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="galeria-fotos" class="gallery-section">
+    <h2>Galeria de Fotos</h2>
+    <div class="gallery" id="photoGallery"></div>
+  </section>
+
+  <section id="galeria-videos" class="gallery-section">
+    <h2>Galeria de Vídeos</h2>
+    <div class="gallery" id="videoGallery"></div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu e-mail" required />
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <span id="closeModal">&times;</span>
+    <div id="modalContent"></div>
+  </div>
+
+  <button id="scrollTopBtn" title="Voltar ao topo">↑</button>
+
+  <script src="src/scripts.js"></script>
+</body>
+</html>
